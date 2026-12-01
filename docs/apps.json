@@ -1,7 +1,7 @@
 {
   "siteTitle": "APKObj 工具 · 分发",
   "publicUrl": "https://xiaoli55979.github.io/apk_obj_release",
-  "generatedAt": "2026-12-01T13:37:18.527Z",
+  "generatedAt": "2026-12-01T14:08:14.393Z",
   "apps": [
     {
       "id": "com.apkobj.tools",
@@ -10,6 +10,18 @@
       "ios": [],
       "android": [],
       "mac": [
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1201.3",
+          "uploadedAt": "2026-12-01T13:46:36Z",
+          "tag": "v2026.1201.3",
+          "releaseName": "APKObj v2026.1201.3",
+          "notes": "APKObj v2026.1201.3\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: bb13b9283482b193760c6b07723feccfaa952861\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.3-update.zip`\n- `apkobj-mac-v2026.1201.3.manifest.json`\n- `apkobj-mac-v2026.1201.3.zip`\n- `apkobj-win-v2026.1201.3-setup.exe`\n- `apkobj-win-v2026.1201.3-update.zip`\n- `apkobj-win-v2026.1201.3.manifest.json`\n- `apkobj-win-v2026.1201.3.zip`\n",
+          "file": "apkobj-mac-v2026.1201.3.zip",
+          "size": 239183065,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.3/apkobj-mac-v2026.1201.3.zip"
+        },
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1201.2",
@@ -33,21 +45,33 @@
           "size": 239093060,
           "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.1/apkobj-mac-v2026.1201.1.zip"
-        },
-        {
-          "bundleId": "com.apkobj.tools",
-          "version": "1.0.24",
-          "uploadedAt": "2026-11-27T07:31:46Z",
-          "tag": "v1.0.24",
-          "releaseName": "APKObj v1.0.24",
-          "notes": "APKObj v1.0.24\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 105a06a795cf74351123a07b2d395505454b52f9\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n\n本版更新:\n- DEX 多态壳改用 dexlib2 结构化重写，彻底随机化壳类名、包名与资产名，移除固定 o.c.A/B/C、tmp_ 前缀及 SourceFile/调试信息。\n- DEX 字符串加密升级为每类独立随机密钥，允许清理 Flutter 胶水 DEX 调试信息，并修复带注解 `.param ... .end param` 块回编问题。\n- B2 原生库（.so）就地壳改为每库独立 AES-128 密钥，擦除明文 B2INJ01 标记并对元数据/密钥掩码化（加载解密后栈清零），同时追加随机 stub 段尾填充。\n- 修复流水线顺序：SO 尾噪移至符号剥离与就地壳之后生效；自动清理 META-INF/*.version、Gradle 元数据、DebugProbesKt.bin 与加壳后失效的 baseline profile；放开合规 PNG 无损私有块覆盖并采用 4 字符资源前缀 salt。\n- `harden dynamize` 新增 `--native-shell-lib`、`--native-shell-abi`、`--native-shell-all` 参数。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的 `首次打不开请双击我.command`。\n\n本次发布资产如下:\n- `apkobj-mac-v1.0.24.zip`\n- `apkobj-mac-v1.0.24-update.zip`\n- `apkobj-mac-v1.0.24.manifest.json`\n- `apkobj-win-v1.0.24.zip`\n- `apkobj-win-v1.0.24-update.zip`\n- `apkobj-win-v1.0.24.manifest.json`",
-          "file": "apkobj-mac-v1.0.24.zip",
-          "size": 239076603,
-          "downloadCount": 2,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v1.0.24/apkobj-mac-v1.0.24.zip"
         }
       ],
       "win": [
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1201.3",
+          "uploadedAt": "2026-12-01T13:46:33Z",
+          "tag": "v2026.1201.3",
+          "releaseName": "APKObj v2026.1201.3",
+          "notes": "APKObj v2026.1201.3\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: bb13b9283482b193760c6b07723feccfaa952861\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.3-update.zip`\n- `apkobj-mac-v2026.1201.3.manifest.json`\n- `apkobj-mac-v2026.1201.3.zip`\n- `apkobj-win-v2026.1201.3-setup.exe`\n- `apkobj-win-v2026.1201.3-update.zip`\n- `apkobj-win-v2026.1201.3.manifest.json`\n- `apkobj-win-v2026.1201.3.zip`\n",
+          "file": "apkobj-win-v2026.1201.3-setup.exe",
+          "size": 206369689,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.3/apkobj-win-v2026.1201.3-setup.exe"
+        },
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1201.3",
+          "uploadedAt": "2026-12-01T13:46:33Z",
+          "tag": "v2026.1201.3",
+          "releaseName": "APKObj v2026.1201.3",
+          "notes": "APKObj v2026.1201.3\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: bb13b9283482b193760c6b07723feccfaa952861\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.3-update.zip`\n- `apkobj-mac-v2026.1201.3.manifest.json`\n- `apkobj-mac-v2026.1201.3.zip`\n- `apkobj-win-v2026.1201.3-setup.exe`\n- `apkobj-win-v2026.1201.3-update.zip`\n- `apkobj-win-v2026.1201.3.manifest.json`\n- `apkobj-win-v2026.1201.3.zip`\n",
+          "file": "apkobj-win-v2026.1201.3.zip",
+          "size": 237750764,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.3/apkobj-win-v2026.1201.3.zip"
+        },
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1201.2",
@@ -83,22 +107,10 @@
           "size": 237684588,
           "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.1/apkobj-win-v2026.1201.1.zip"
-        },
-        {
-          "bundleId": "com.apkobj.tools",
-          "version": "1.0.24",
-          "uploadedAt": "2026-11-27T07:31:44Z",
-          "tag": "v1.0.24",
-          "releaseName": "APKObj v1.0.24",
-          "notes": "APKObj v1.0.24\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 105a06a795cf74351123a07b2d395505454b52f9\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n\n本版更新:\n- DEX 多态壳改用 dexlib2 结构化重写，彻底随机化壳类名、包名与资产名，移除固定 o.c.A/B/C、tmp_ 前缀及 SourceFile/调试信息。\n- DEX 字符串加密升级为每类独立随机密钥，允许清理 Flutter 胶水 DEX 调试信息，并修复带注解 `.param ... .end param` 块回编问题。\n- B2 原生库（.so）就地壳改为每库独立 AES-128 密钥，擦除明文 B2INJ01 标记并对元数据/密钥掩码化（加载解密后栈清零），同时追加随机 stub 段尾填充。\n- 修复流水线顺序：SO 尾噪移至符号剥离与就地壳之后生效；自动清理 META-INF/*.version、Gradle 元数据、DebugProbesKt.bin 与加壳后失效的 baseline profile；放开合规 PNG 无损私有块覆盖并采用 4 字符资源前缀 salt。\n- `harden dynamize` 新增 `--native-shell-lib`、`--native-shell-abi`、`--native-shell-all` 参数。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的 `首次打不开请双击我.command`。\n\n本次发布资产如下:\n- `apkobj-mac-v1.0.24.zip`\n- `apkobj-mac-v1.0.24-update.zip`\n- `apkobj-mac-v1.0.24.manifest.json`\n- `apkobj-win-v1.0.24.zip`\n- `apkobj-win-v1.0.24-update.zip`\n- `apkobj-win-v1.0.24.manifest.json`",
-          "file": "apkobj-win-v1.0.24.zip",
-          "size": 237674537,
-          "downloadCount": 1,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v1.0.24/apkobj-win-v1.0.24.zip"
         }
       ],
       "showPlatformBundleIds": false,
-      "latestAt": "2026-12-01T08:57:04Z"
+      "latestAt": "2026-12-01T13:46:36Z"
     }
   ]
 }
