@@ -1,7 +1,7 @@
 {
   "siteTitle": "APKObj 工具 · 分发",
   "publicUrl": "https://xiaoli55979.github.io/apk_obj_release",
-  "generatedAt": "2026-12-01T08:13:08.196Z",
+  "generatedAt": "2026-12-01T09:09:53.443Z",
   "apps": [
     {
       "id": "com.apkobj.tools",
@@ -16,10 +16,10 @@
           "uploadedAt": "2026-12-01T08:07:44Z",
           "tag": "v2026.1201.2",
           "releaseName": "APKObj v2026.1201.2",
-          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: f5720398d73ebc63c4788e025d2b029ca178c2ac\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.2-update.zip`\n- `apkobj-mac-v2026.1201.2.manifest.json`\n- `apkobj-mac-v2026.1201.2.zip`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
+          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 0844c20d6e200dcb5cbee1a075ed38bfb585523a\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-win-v2026.1201.2-setup.exe`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
           "file": "apkobj-mac-v2026.1201.2.zip",
           "size": 239169618,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.2/apkobj-mac-v2026.1201.2.zip"
         },
         {
@@ -51,26 +51,26 @@
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1201.2",
-          "uploadedAt": "2026-12-01T08:07:44Z",
+          "uploadedAt": "2026-12-01T08:57:04Z",
           "tag": "v2026.1201.2",
           "releaseName": "APKObj v2026.1201.2",
-          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: f5720398d73ebc63c4788e025d2b029ca178c2ac\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.2-update.zip`\n- `apkobj-mac-v2026.1201.2.manifest.json`\n- `apkobj-mac-v2026.1201.2.zip`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
+          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 0844c20d6e200dcb5cbee1a075ed38bfb585523a\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-win-v2026.1201.2-setup.exe`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
           "file": "apkobj-win-v2026.1201.2.zip",
-          "size": 237738774,
+          "size": 237739027,
           "downloadCount": 0,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.2/apkobj-win-v2026.1201.2.zip"
         },
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1201.2",
-          "uploadedAt": "2026-12-01T08:05:24Z",
-          "tag": "engine-v2026.1201.2",
-          "releaseName": "APKObj Engine v2026.1201.2",
-          "notes": "APKObj 加固引擎独立包 v2026.1201.2（协议版本 v1）\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: d242a6e014c511a9f5bae9811c4b4f893280b119\n\n说明:\n- 本发布为独立加固引擎包（仅包含 bin/ 与 lib/*.jar，macOS / Windows 通用），不包含 JRE 与 GUI。\n- 桌面端用户可在「设置 → 版本与更新」中一键热更新引擎，无需重装桌面客户端，不破坏 macOS 签名。\n- 其他产品可直接下载 `apkobj-engine-v2026.1201.2.zip` 解压，配合 JDK 17 调用 CLI（`apkobj version --json` / `apkobj harden ... --json`）对接。\n\n本次资产:\n- `apkobj-engine-v2026.1201.2.zip`\n- `apkobj-engine-v2026.1201.2.manifest.json`\n",
-          "file": "apkobj-engine-v2026.1201.2.zip",
-          "size": 50170251,
+          "uploadedAt": "2026-12-01T08:57:00Z",
+          "tag": "v2026.1201.2",
+          "releaseName": "APKObj v2026.1201.2",
+          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 0844c20d6e200dcb5cbee1a075ed38bfb585523a\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-win-v2026.1201.2-setup.exe`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
+          "file": "apkobj-win-v2026.1201.2-setup.exe",
+          "size": 206349093,
           "downloadCount": 0,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/engine-v2026.1201.2/apkobj-engine-v2026.1201.2.zip"
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.2/apkobj-win-v2026.1201.2-setup.exe"
         },
         {
           "bundleId": "com.apkobj.tools",
@@ -98,7 +98,7 @@
         }
       ],
       "showPlatformBundleIds": false,
-      "latestAt": "2026-12-01T08:07:44Z"
+      "latestAt": "2026-12-01T08:57:04Z"
     }
   ]
 }
