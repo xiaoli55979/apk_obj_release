@@ -72,13 +72,20 @@ const entry = (file, version = 'v1.0.11', count = 2) => ({
 test('legacy metadata never offers an incremental archive as the main installer', async () => {
   const { ids } = await render({ apps: [{ id: 'com.apkobj.tools', name: 'APKObj',
     mac: [entry('apkobj-mac-v1.0.11-update.zip'), entry('apkobj-mac-v1.0.11.zip')],
-    win: [entry('apkobj-win-v1.0.11-update.zip'), entry('apkobj-win-v1.0.11.zip')],
+    win: [
+      entry('apkobj-engine-v2026.1201.2.zip', '2026.1201.2'),
+      entry('apkobj-win-v2026.1201.2-setup.exe', '2026.1201.2'),
+      entry('apkobj-win-v1.0.11-update.zip'),
+      entry('apkobj-win-v1.0.11.zip'),
+    ],
   }] });
   const links = walk(ids['app-list']).filter(element => element.tag === 'a');
   assert.deepEqual(links.map(element => element.href), [
     'https://example.com/apkobj-mac-v1.0.11.zip',
+    'https://example.com/apkobj-win-v2026.1201.2-setup.exe',
     'https://example.com/apkobj-win-v1.0.11.zip',
   ]);
+  assert.match(text(ids['app-list']), /v2026\.12\.01\.2/);
   assert.match(text(ids['app-list']), /下载 2 次/);
   assert.doesNotMatch(text(ids['app-list']), /vv1\.0\.11/);
 });

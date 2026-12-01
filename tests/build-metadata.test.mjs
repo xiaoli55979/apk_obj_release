@@ -142,6 +142,8 @@ test('offers full installers and excludes desktop update payloads and manifests'
     'apkobj-mac-v1.0.12-incremental.zip',
     'apkobj-win-v1.0.12-delta.zip',
     'APKOBJ-WIN-v1.0.12-UPDATE.ZIP',
+    'apkobj-engine-v2026.1201.2.zip',
+    'apkobj-engine-v2026.1201.2.manifest.json',
     'apkobj-mac-v1.0.12.manifest.json',
     'apkobj-win-v1.0.12.manifest.json',
     'SHA256SUMS',

@@ -106,7 +106,7 @@ export function packagePlatform(name) {
 export function isInstallPackage(name) {
   const platform = packagePlatform(name);
   if (!platform) return false;
-  return !(['mac', 'win'].includes(platform) && /(?:^|[-_.])(update|incremental|delta)(?:[-_.]|$)/i.test(name));
+  return !(['mac', 'win'].includes(platform) && /(?:^|[-_.])(update|incremental|delta|engine)(?:[-_.]|$)/i.test(name));
 }
 
 // 发布脚本的文件名通常是 <project>_<version>.<ext>。先用这个无需下载即可取得的

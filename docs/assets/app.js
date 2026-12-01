@@ -10,13 +10,28 @@
   const WIN_ZIP_META = { btnLabel: 'Windows 便携版', qrTitle: '扫码下载 Windows 便携版', hint: '.zip 解压后直接运行',   histLabel: '下载', histTitle: 'Windows 便携版历史' };
 
   function vlabel(version) {
-    return 'v' + String(version || '').replace(/^v(?=\d)/i, '');
+    const clean = String(version || '').trim().replace(/^v(?=\d)/i, '').split('+')[0];
+    const m = clean.match(/^(\d{4})\.(\d{3,4})\.(\d+)$/);
+    if (m) {
+      const year = Number(m[1]);
+      const mid = Number(m[2]);
+      const rev = m[3];
+      if (year >= 2020 && mid >= 101 && mid <= 1231) {
+        const month = Math.floor(mid / 100);
+        const day = mid % 100;
+        const dt = new Date(year, month - 1, day);
+        if (dt.getFullYear() === year && dt.getMonth() === month - 1 && dt.getDate() === day) {
+          return `v${year}.${String(month).padStart(2, '0')}.${String(day).padStart(2, '0')}.${rev}`;
+        }
+      }
+    }
+    return 'v' + clean;
   }
 
   function isInstallEntry(entry, platform) {
     const file = String(entry?.file || '');
     return /\.(ipa|apk|dmg|exe|zip)$/i.test(file)
-      && !(['mac', 'win'].includes(platform) && /(?:^|[-_.])(update|incremental|delta)(?:[-_.]|$)/i.test(file));
+      && !(['mac', 'win'].includes(platform) && /(?:^|[-_.])(update|incremental|delta|engine)(?:[-_.]|$)/i.test(file));
   }
 
   function normalizeApp(app) {
