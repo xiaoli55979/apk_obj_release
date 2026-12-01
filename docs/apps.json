@@ -1,7 +1,7 @@
 {
   "siteTitle": "APKObj 工具 · 分发",
   "publicUrl": "https://xiaoli55979.github.io/apk_obj_release",
-  "generatedAt": "2026-12-01T08:06:06.729Z",
+  "generatedAt": "2026-12-01T08:12:53.238Z",
   "apps": [
     {
       "id": "com.apkobj.tools",
@@ -10,6 +10,18 @@
       "ios": [],
       "android": [],
       "mac": [
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1201.2",
+          "uploadedAt": "2026-12-01T08:07:44Z",
+          "tag": "v2026.1201.2",
+          "releaseName": "APKObj v2026.1201.2",
+          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: f5720398d73ebc63c4788e025d2b029ca178c2ac\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.2-update.zip`\n- `apkobj-mac-v2026.1201.2.manifest.json`\n- `apkobj-mac-v2026.1201.2.zip`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
+          "file": "apkobj-mac-v2026.1201.2.zip",
+          "size": 239169618,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.2/apkobj-mac-v2026.1201.2.zip"
+        },
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1201.1",
@@ -33,21 +45,21 @@
           "size": 239076603,
           "downloadCount": 2,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v1.0.24/apkobj-mac-v1.0.24.zip"
-        },
-        {
-          "bundleId": "com.apkobj.tools",
-          "version": "1.0.23",
-          "uploadedAt": "2026-11-12T03:26:57Z",
-          "tag": "v1.0.23",
-          "releaseName": "APKObj v1.0.23",
-          "notes": "APKObj v1.0.23\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: c22b11d8bbed0346916a7361204ce625221daac4\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v1.0.23-update.zip`\n- `apkobj-mac-v1.0.23.manifest.json`\n- `apkobj-mac-v1.0.23.zip`\n- `apkobj-win-v1.0.23-update.zip`\n- `apkobj-win-v1.0.23.manifest.json`\n- `apkobj-win-v1.0.23.zip`\n",
-          "file": "apkobj-mac-v1.0.23.zip",
-          "size": 239065536,
-          "downloadCount": 1,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v1.0.23/apkobj-mac-v1.0.23.zip"
         }
       ],
       "win": [
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1201.2",
+          "uploadedAt": "2026-12-01T08:07:44Z",
+          "tag": "v2026.1201.2",
+          "releaseName": "APKObj v2026.1201.2",
+          "notes": "APKObj v2026.1201.2\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: f5720398d73ebc63c4788e025d2b029ca178c2ac\n\n发布平台:\n- Windows: 全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1201.2-update.zip`\n- `apkobj-mac-v2026.1201.2.manifest.json`\n- `apkobj-mac-v2026.1201.2.zip`\n- `apkobj-win-v2026.1201.2-update.zip`\n- `apkobj-win-v2026.1201.2.manifest.json`\n- `apkobj-win-v2026.1201.2.zip`\n",
+          "file": "apkobj-win-v2026.1201.2.zip",
+          "size": 237738774,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1201.2/apkobj-win-v2026.1201.2.zip"
+        },
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1201.2",
@@ -86,7 +98,7 @@
         }
       ],
       "showPlatformBundleIds": false,
-      "latestAt": "2026-12-01T08:05:24Z"
+      "latestAt": "2026-12-01T08:07:44Z"
     }
   ]
 }
