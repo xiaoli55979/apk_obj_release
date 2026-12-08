@@ -1,7 +1,7 @@
 {
   "siteTitle": "APKObj 工具 · 分发",
   "publicUrl": "https://xiaoli55979.github.io/apk_obj_release",
-  "generatedAt": "2026-12-08T06:01:58.919Z",
+  "generatedAt": "2026-12-08T15:12:08.031Z",
   "apps": [
     {
       "id": "com.apkobj.tools",
@@ -12,6 +12,18 @@
       "mac": [
         {
           "bundleId": "com.apkobj.tools",
+          "version": "2026.1208.7",
+          "uploadedAt": "2026-12-08T14:57:48Z",
+          "tag": "v2026.1208.7",
+          "releaseName": "APKObj v2026.1208.7",
+          "notes": "APKObj v2026.1208.7\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: bb172717827e2d2b52cd5d7d8b753e306d123306\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.7-update.zip`\n- `apkobj-mac-v2026.1208.7.manifest.json`\n- `apkobj-mac-v2026.1208.7.zip`\n- `apkobj-win-v2026.1208.7-setup.exe`\n- `apkobj-win-v2026.1208.7-update.zip`\n- `apkobj-win-v2026.1208.7.manifest.json`\n- `apkobj-win-v2026.1208.7.zip`\n",
+          "file": "apkobj-mac-v2026.1208.7.zip",
+          "size": 239417564,
+          "downloadCount": 3,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.7/apkobj-mac-v2026.1208.7.zip"
+        },
+        {
+          "bundleId": "com.apkobj.tools",
           "version": "2026.1208.5",
           "uploadedAt": "2026-12-08T06:01:20Z",
           "tag": "v2026.1208.5",
@@ -19,7 +31,7 @@
           "notes": "APKObj v2026.1208.5\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 05c11a33ec2a5ce52d86d454a39673173a92c5cc\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.5-update.zip`\n- `apkobj-mac-v2026.1208.5.manifest.json`\n- `apkobj-mac-v2026.1208.5.zip`\n- `apkobj-win-v2026.1208.5-setup.exe`\n- `apkobj-win-v2026.1208.5-update.zip`\n- `apkobj-win-v2026.1208.5.manifest.json`\n- `apkobj-win-v2026.1208.5.zip`\n",
           "file": "apkobj-mac-v2026.1208.5.zip",
           "size": 239422444,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.5/apkobj-mac-v2026.1208.5.zip"
         },
         {
@@ -33,21 +45,33 @@
           "size": 239377260,
           "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.4/apkobj-mac-v2026.1208.4.zip"
-        },
-        {
-          "bundleId": "com.apkobj.tools",
-          "version": "2026.1208.3",
-          "uploadedAt": "2026-12-08T03:21:51Z",
-          "tag": "v2026.1208.3",
-          "releaseName": "APKObj v2026.1208.3",
-          "notes": "APKObj v2026.1208.3\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 748be0385e85260d8f1c529ec702c3f6d9698206\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.3-update.zip`\n- `apkobj-mac-v2026.1208.3.manifest.json`\n- `apkobj-mac-v2026.1208.3.zip`\n- `apkobj-win-v2026.1208.3-setup.exe`\n- `apkobj-win-v2026.1208.3-update.zip`\n- `apkobj-win-v2026.1208.3.manifest.json`\n- `apkobj-win-v2026.1208.3.zip`\n",
-          "file": "apkobj-mac-v2026.1208.3.zip",
-          "size": 239370567,
-          "downloadCount": 1,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.3/apkobj-mac-v2026.1208.3.zip"
         }
       ],
       "win": [
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1208.7",
+          "uploadedAt": "2026-12-08T14:57:49Z",
+          "tag": "v2026.1208.7",
+          "releaseName": "APKObj v2026.1208.7",
+          "notes": "APKObj v2026.1208.7\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: bb172717827e2d2b52cd5d7d8b753e306d123306\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.7-update.zip`\n- `apkobj-mac-v2026.1208.7.manifest.json`\n- `apkobj-mac-v2026.1208.7.zip`\n- `apkobj-win-v2026.1208.7-setup.exe`\n- `apkobj-win-v2026.1208.7-update.zip`\n- `apkobj-win-v2026.1208.7.manifest.json`\n- `apkobj-win-v2026.1208.7.zip`\n",
+          "file": "apkobj-win-v2026.1208.7.zip",
+          "size": 237979018,
+          "downloadCount": 1,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.7/apkobj-win-v2026.1208.7.zip"
+        },
+        {
+          "bundleId": "com.apkobj.tools",
+          "version": "2026.1208.7",
+          "uploadedAt": "2026-12-08T14:57:47Z",
+          "tag": "v2026.1208.7",
+          "releaseName": "APKObj v2026.1208.7",
+          "notes": "APKObj v2026.1208.7\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: bb172717827e2d2b52cd5d7d8b753e306d123306\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.7-update.zip`\n- `apkobj-mac-v2026.1208.7.manifest.json`\n- `apkobj-mac-v2026.1208.7.zip`\n- `apkobj-win-v2026.1208.7-setup.exe`\n- `apkobj-win-v2026.1208.7-update.zip`\n- `apkobj-win-v2026.1208.7.manifest.json`\n- `apkobj-win-v2026.1208.7.zip`\n",
+          "file": "apkobj-win-v2026.1208.7-setup.exe",
+          "size": 206582212,
+          "downloadCount": 2,
+          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.7/apkobj-win-v2026.1208.7-setup.exe"
+        },
         {
           "bundleId": "com.apkobj.tools",
           "version": "2026.1208.5",
@@ -57,7 +81,7 @@
           "notes": "APKObj v2026.1208.5\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 05c11a33ec2a5ce52d86d454a39673173a92c5cc\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.5-update.zip`\n- `apkobj-mac-v2026.1208.5.manifest.json`\n- `apkobj-mac-v2026.1208.5.zip`\n- `apkobj-win-v2026.1208.5-setup.exe`\n- `apkobj-win-v2026.1208.5-update.zip`\n- `apkobj-win-v2026.1208.5.manifest.json`\n- `apkobj-win-v2026.1208.5.zip`\n",
           "file": "apkobj-win-v2026.1208.5-setup.exe",
           "size": 206590989,
-          "downloadCount": 0,
+          "downloadCount": 3,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.5/apkobj-win-v2026.1208.5-setup.exe"
         },
         {
@@ -69,7 +93,7 @@
           "notes": "APKObj v2026.1208.5\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 05c11a33ec2a5ce52d86d454a39673173a92c5cc\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.5-update.zip`\n- `apkobj-mac-v2026.1208.5.manifest.json`\n- `apkobj-mac-v2026.1208.5.zip`\n- `apkobj-win-v2026.1208.5-setup.exe`\n- `apkobj-win-v2026.1208.5-update.zip`\n- `apkobj-win-v2026.1208.5.manifest.json`\n- `apkobj-win-v2026.1208.5.zip`\n",
           "file": "apkobj-win-v2026.1208.5.zip",
           "size": 237983409,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.5/apkobj-win-v2026.1208.5.zip"
         },
         {
@@ -95,34 +119,10 @@
           "size": 237944756,
           "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.4/apkobj-win-v2026.1208.4.zip"
-        },
-        {
-          "bundleId": "com.apkobj.tools",
-          "version": "2026.1208.3",
-          "uploadedAt": "2026-12-08T03:21:51Z",
-          "tag": "v2026.1208.3",
-          "releaseName": "APKObj v2026.1208.3",
-          "notes": "APKObj v2026.1208.3\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 748be0385e85260d8f1c529ec702c3f6d9698206\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.3-update.zip`\n- `apkobj-mac-v2026.1208.3.manifest.json`\n- `apkobj-mac-v2026.1208.3.zip`\n- `apkobj-win-v2026.1208.3-setup.exe`\n- `apkobj-win-v2026.1208.3-update.zip`\n- `apkobj-win-v2026.1208.3.manifest.json`\n- `apkobj-win-v2026.1208.3.zip`\n",
-          "file": "apkobj-win-v2026.1208.3.zip",
-          "size": 237940758,
-          "downloadCount": 1,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.3/apkobj-win-v2026.1208.3.zip"
-        },
-        {
-          "bundleId": "com.apkobj.tools",
-          "version": "2026.1208.3",
-          "uploadedAt": "2026-12-08T03:21:50Z",
-          "tag": "v2026.1208.3",
-          "releaseName": "APKObj v2026.1208.3",
-          "notes": "APKObj v2026.1208.3\n\n来源仓库: https://github.com/xiaoli55979/apk_obj\n来源提交: 748be0385e85260d8f1c529ec702c3f6d9698206\n\n发布平台:\n- Windows: 离线安装包（.exe，内置全部运行库、JRE 17 与工具链）、绿色全量包、增量包、manifest\n- macOS: 全量包、增量包、manifest\n备注:\n- 在项目运行历史中展开一条记录，可以看到 SO 就地壳实际处理了多少个库，以及各 ABI 的数量。\n- 命令行启用 VirusTotal 自检时只构建一次。检测未通过或服务不可用时返回失败，保留已有输出。普通项目打包的本地评分只写入报告。\n- 引擎异常上报中移除了原始命令行参数，避免上传参数中的密钥。\n- macOS 使用本地签名，未做 Apple 公证；首次打开被系统拦截时，可运行完整包同目录的首次打不开请双击我.command。\n- macOS 最低版本为 12.0，GUI 与内置 JRE 使用相同架构。\n- 本次发布资产如下。\n\n- `apkobj-mac-v2026.1208.3-update.zip`\n- `apkobj-mac-v2026.1208.3.manifest.json`\n- `apkobj-mac-v2026.1208.3.zip`\n- `apkobj-win-v2026.1208.3-setup.exe`\n- `apkobj-win-v2026.1208.3-update.zip`\n- `apkobj-win-v2026.1208.3.manifest.json`\n- `apkobj-win-v2026.1208.3.zip`\n",
-          "file": "apkobj-win-v2026.1208.3-setup.exe",
-          "size": 206552697,
-          "downloadCount": 2,
-          "downloadUrl": "https://github.com/xiaoli55979/apk_obj_release/releases/download/v2026.1208.3/apkobj-win-v2026.1208.3-setup.exe"
         }
       ],
       "showPlatformBundleIds": false,
-      "latestAt": "2026-12-08T06:01:22Z"
+      "latestAt": "2026-12-08T14:57:49Z"
     }
   ]
 }
